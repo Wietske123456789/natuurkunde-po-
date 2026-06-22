@@ -18,8 +18,3 @@ basic.forever(function () {
         pins.digitalWritePin(DigitalPin.P0, 0)
     }
 })
-basic.forever(function () {
-    while (0 < 0) {
-    	
-    }
-})
